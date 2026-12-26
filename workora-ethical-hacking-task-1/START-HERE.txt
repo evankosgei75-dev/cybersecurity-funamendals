@@ -1,0 +1,116 @@
+WORKORA TASK KIT
+Ethical Hacking - Task 1 of 7: Cybersecurity Fundamentals
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will write a structured technical paper on the three goals of security
+(confidentiality, integrity, availability), four common attacks (phishing,
+ransomware, man-in-the-middle, SQL injection) and three controls (MFA,
+encryption, least privilege). You will practise on eight made-up incidents
+and build a small threat model before you write.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-fundamentals-guide.pdf
+    How the paper is organised, the CIA triad, finding real failure
+    examples, four attack vectors, three controls, a small threat model,
+    writing and citing well, common problems and a checklist.
+- 2-technical-paper-template.docx
+    Your paper: the title block, every section with prompts, three
+    comparison tables, the threat model table and a numbered reference list.
+- 3-incident-casebook.pdf
+    Eight made-up incidents at Saffronwing Logistics, a made-up parcel
+    company, with four questions to answer for each and a summary table.
+- 4-threat-model-worksheet.xlsx
+    A threat model of the casebook company: its assets, two example threats,
+    and rows where likelihood times impact gives the risk and its rating.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-fundamentals-guide.pdf up to "Four attack vectors".
+2.  Read 3-incident-casebook.pdf and answer its four questions for each case
+    in your notes.
+3.  Find one real failure example for each goal, from an official source you
+    can link.
+4.  Fill in 4-threat-model-worksheet.xlsx: add threats, rate them, choose
+    controls.
+5.  Write sections 2 to 5 of 2-technical-paper-template.docx, then the
+    introduction, conclusion and abstract.
+6.  Check every claim has a numbered source, delete the prompts, and save
+    the paper as PDF.
+
+WHAT TO HAND IN
+---------------
+- A link to your technical paper as a PDF (Google Drive or similar).
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] Each goal has a definition with a source and a real failure example with
+    a link.
+[ ] All four attack vectors and all three controls are covered, with what
+    each control misses.
+[ ] The threat model lists the three highest risks and a first control for
+    each.
+[ ] At least six numbered sources, three of them official; no copied
+    sentences.
+[ ] Your name and "Workora Ethical Hacking, Task 1" are on the first page.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- NIST glossary: confidentiality
+    https://csrc.nist.gov/glossary/term/confidentiality
+    The official US definitions of the three security goals; this page and
+    its neighbours for integrity and availability.
+- NIST glossary: least privilege
+    https://csrc.nist.gov/glossary/term/least_privilege
+    Least privilege defined in one sentence, with the standards it comes
+    from.
+- MITRE ATT&CK: Phishing (T1566)
+    https://attack.mitre.org/techniques/T1566/
+    How phishing is used, real groups that use it, and the defences that
+    help.
+- MITRE ATT&CK: Data Encrypted for Impact (T1486)
+    https://attack.mitre.org/techniques/T1486/
+    The ransomware technique, with detection ideas and mitigations.
+- MITRE ATT&CK: Adversary-in-the-Middle (T1557)
+    https://attack.mitre.org/techniques/T1557/
+    Man-in-the-middle attacks as defenders describe them.
+- CWE-89: SQL injection
+    https://cwe.mitre.org/data/definitions/89.html
+    The weakness behind SQL injection, its consequences and how to prevent
+    it.
+- NCSC: ransomware
+    https://www.ncsc.gov.uk/ransomware/home
+    The UK National Cyber Security Centre on how ransomware works and why
+    offline backups matter.
+- OWASP: Multifactor Authentication Cheat Sheet
+    https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html
+    Kinds of MFA, which ones resist phishing, and attacks such as push
+    bombing and SIM swaps.
+- Threat Modeling Manifesto
+    https://www.threatmodelingmanifesto.org/
+    The four questions of threat modelling, from the people who teach it.
+- CERT-In: advisories
+    https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST
+    India's national computer emergency team: official advisories, good
+    sources for real examples.
+
+PLEASE NOTE
+-----------
+- Saffronwing Logistics, its people, systems, addresses and every event in
+  this kit are made up for practice. Do not look them up or try them on the
+  internet.
+- The paper needs real examples for the three goals: take them from sources
+  you can link, and write them in your own words.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.
